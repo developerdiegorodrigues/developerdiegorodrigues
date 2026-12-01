@@ -13,9 +13,6 @@
 ### 🎫 Um pouco sobre mim
 **Desenvolvedor Full Stack**, sou um profissional experiente em transformar ideias em soluções digitais robustas, que fazem diferença no mercado. Com profundo conhecimento em hospedagem de aplicações em nuvem, possuo sólida bagagem profissional e um compromisso constante com a evolução.
 
-Atualmente desenvolvendo a plataforma [Nox Shop](https://nonprod.noxlab.com.br/blog/about/history).
-
-*Sim! Essa página inicial estava bugada. Eu estava sem tempo* 🤪
 <br/>
 <br/>
 
@@ -94,3 +91,4 @@ Atualmente desenvolvendo a plataforma [Nox Shop](https://nonprod.noxlab.com.br/b
 ![Markdown](https://img.shields.io/badge/markdown-%23323330.svg?style=plastic&logo=markdown&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-%23323330?style=plastic&logo=JSON%20web%20tokens)
 ![Figma](https://img.shields.io/badge/figma-%23323330.svg?style=plastic&logo=figma&logoColor=white)
+(...)
